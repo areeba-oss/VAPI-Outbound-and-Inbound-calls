@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Agent Call Recordings</title>
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--ink:#1a1a2e;--mute:#6b7280;--line:#e5e7eb;--accent:#1a1a2e;--hl:#eef2ff}
+  @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#181b22;--ink:#e8eaf0;--mute:#9aa3b2;--line:#2a2f3a;--accent:#8ea2ff;--hl:#222a44}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header{padding:20px 16px 8px;max-width:920px;margin:0 auto}
+  h1{margin:0 0 4px;font-size:20px}
+  .sub{color:var(--mute);font-size:13px}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;max-width:920px;margin:12px auto;padding:0 16px}
+  .bar input,.bar select{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+  .bar input[type=search]{flex:1;min-width:180px}
+  main{max-width:920px;margin:0 auto;padding:0 16px 48px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+  .card.hl{border-color:var(--accent);background:var(--hl)}
+  .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .name{font-weight:650}
+  .meta{color:var(--mute);font-size:13px}
+  audio{width:100%;margin-top:10px}
+  details{margin-top:8px}
+  summary{cursor:pointer;color:var(--mute);font-size:13px}
+  pre{white-space:pre-wrap;word-wrap:break-word;font:13px/1.5 inherit;margin:8px 0 0}
+  .dl{font-size:13px;color:var(--accent)}
+  .empty{text-align:center;color:var(--mute);padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sales Agent Call Recordings</h1>
+  <div class="sub" id="count">Loading…</div>
+</header>
+<div class="bar">
+  <input type="search" id="q" placeholder="Search name, company, summary, transcript…">
+  <select id="range">
+    <option value="0">All time</option>
+    <option value="7">Last 7 days</option>
+    <option value="30">Last 30 days</option>
+    <option value="90">Last 90 days</option>
+  </select>
+</div>
+<main id="list"></main>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let calls = [];
+const focusId = new URLSearchParams(location.search).get('call');
+
+function fmtDur(s){ if(s==null) return ''; const m=Math.floor(s/60), r=s%60; return `${m}:${String(r).padStart(2,'0')}`; }
+function fmtDate(d){ if(!d) return ''; return new Date(d).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'}); }
+
+function render(){
+  const q = $('#q').value.trim().toLowerCase();
+  const days = +$('#range').value;
+  const cutoff = days ? Date.now() - days*864e5 : 0;
+  let rows = calls.filter(c => {
+    if (cutoff && new Date(c.startedAt||0).getTime() < cutoff) return false;
+    if (!q) return true;
+    return [c.leadName,c.company,c.request,c.summary,c.transcript].join(' ').toLowerCase().includes(q);
+  });
+  if (focusId && !q) rows.sort((a,b)=>(b.callId===focusId)-(a.callId===focusId));
+  $('#count').textContent = `${rows.length} of ${calls.length} recordings`;
+  $('#list').innerHTML = rows.length ? rows.map(c => `
+    <div class="card ${c.callId===focusId?'hl':''}" id="c-${esc(c.callId)}">
+      <div class="top">
+        <div><span class="name">${esc(c.leadName)}</span>${c.company?` · ${esc(c.company)}`:''}</div>
+        <div class="meta">${esc(fmtDate(c.startedAt))}${c.durationSec!=null?` · ${fmtDur(c.durationSec)}`:''}</div>
+      </div>
+      ${c.request?`<div class="meta">${esc(c.request)}</div>`:''}
+      ${c.summary?`<div style="margin-top:6px">${esc(c.summary)}</div>`:''}
+      <audio controls preload="none" src="${esc(c.audio)}"></audio>
+      <div class="meta" style="margin-top:6px"><a class="dl" href="${esc(c.audio)}" download>Download</a></div>
+      ${c.transcript?`<details><summary>Transcript</summary><pre>${esc(c.transcript)}</pre></details>`:''}
+    </div>`).join('') : '<div class="empty">No recordings found.</div>';
+  if (focusId) { const el = document.getElementById('c-'+focusId); if (el) el.scrollIntoView({block:'center'}); }
+}
+
+fetch('index.json', {cache:'no-cache'}).then(r => r.json()).then(d => {
+  calls = d.calls || [];
+  render();
+}).catch(() => { $('#count').textContent = 'Could not load index.json'; });
+
+$('#q').addEventListener('input', render);
+$('#range').addEventListener('change', render);
+</script>
+</body>
+</html>
