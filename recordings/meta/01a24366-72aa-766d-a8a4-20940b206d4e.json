@@ -1,0 +1,13 @@
+{
+  "callId": "01a24366-72aa-766d-a8a4-20940b206d4e",
+  "leadName": "Shi",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-04T23:32:03.739Z",
+  "endedAt": "2026-12-04T23:32:12.849Z",
+  "durationSec": 9,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech initiated the call, attempting to connect with Shay. The conversation ended almost immediately after Bella introduced herself and asked to speak with Shay, as the customer terminated the call.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Shay?\n",
+  "audio": "recordings/2026/12/01a24366-72aa-766d-a8a4-20940b206d4e.wav"
+}
