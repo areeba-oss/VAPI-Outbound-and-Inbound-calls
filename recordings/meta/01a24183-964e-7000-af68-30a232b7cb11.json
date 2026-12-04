@@ -1,0 +1,13 @@
+{
+  "callId": "01a24183-964e-7000-af68-30a232b7cb11",
+  "leadName": "TEST4HUBSPOT",
+  "company": "test",
+  "request": "#contact_page_form .elementor-form, .elementor-form-waiting",
+  "startedAt": "2026-12-04T14:44:33.209Z",
+  "endedAt": "2026-12-04T14:45:07.219Z",
+  "durationSec": 34,
+  "endedReason": "silence-timed-out",
+  "summary": "",
+  "transcript": "",
+  "audio": "recordings/2026/12/01a24183-964e-7000-af68-30a232b7cb11.wav"
+}
