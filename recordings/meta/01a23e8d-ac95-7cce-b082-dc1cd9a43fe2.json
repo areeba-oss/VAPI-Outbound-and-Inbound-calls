@@ -1,0 +1,13 @@
+{
+  "callId": "01a23e8d-ac95-7cce-b082-dc1cd9a43fe2",
+  "leadName": "Shahnawar",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-04T00:56:53.239Z",
+  "endedAt": "2026-12-04T00:58:12.099Z",
+  "durationSec": 79,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Shanawar regarding an Amazon brand growth inquiry, where Shanawar identified sales as their main challenge. A meeting was scheduled with a business consultant for Monday at 11 AM Eastern Time, and the meeting details were sent to Shanawar's email address.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Shanawar?\nUser: Yes.\nAI: Hi, Shanawar. You reached out about Amazon brand growth. What's the main challenge you're facing right now?\nUser: Sales.\nAI: I'd love to get you on a quick call with 1 of our business consultants. When works best for you?\nUser: Next week.\nAI: What day and time work best for you, and what time zone are you in?\nUser: Monday. Southeastern. 11 AM.\nAI: Just to make sure I get that right, what time zone are you in exactly?\nUser: Southeastern. Eastern Time Zone in Florida.\nAI: Monday at 11 AM eastern works. I have your email as Malik Salim fourth year 1 seen at Gmail dot com. Is that correct?\nUser: Yes.\nAI: I have sent your meeting details to our consultant. Please do expect a call from us.\nUser: Okay.\n",
+  "audio": "recordings/2026/12/01a23e8d-ac95-7cce-b082-dc1cd9a43fe2.wav"
+}
