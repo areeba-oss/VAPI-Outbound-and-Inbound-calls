@@ -1,0 +1,13 @@
+{
+  "callId": "01a24748-9fcd-7000-99b5-e5febc90ed68",
+  "leadName": "Suncica",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-05T17:37:57.786Z",
+  "endedAt": "2026-12-05T17:38:16.436Z",
+  "durationSec": 19,
+  "endedReason": "customer-ended-call",
+  "summary": "The call was forwarded to an automated voice messaging system for the number 4145888169, but the mailbox was full and could not accept any messages. The call ended because the customer disconnected.",
+  "transcript": "User: Your call has been forwarded to an automated voice messaging system. 4 1 4 5 8 8 8 1 6 9 is not available. The mailbox is full and cannot accept any messages at this time. Goodbye.\n",
+  "audio": "recordings/2026/12/01a24748-9fcd-7000-99b5-e5febc90ed68.wav"
+}
