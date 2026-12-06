@@ -1,0 +1,13 @@
+{
+  "callId": "01a24cad-4fcc-7001-8590-8b3536558929",
+  "leadName": "Pamela",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-06T18:46:29.045Z",
+  "endedAt": "2026-12-06T18:47:04.943Z",
+  "durationSec": 36,
+  "endedReason": "assistant-said-end-call-phrase",
+  "summary": "An AI attempted to leave a message for Pam Fields, but her mailbox was full. The AI then declined to send an SMS notification and ended the call without leaving a message.",
+  "transcript": "User: Please leave your message for Pam Fields. Sorry. Mailbox is full. To send an SMS notification, press 5.\nAI: Hi, Pamela. This is Bella from SPC Tech.\nUser: To send an SMS notification, press 5.\nAI: No message. Thank you.\nUser: To send an SMS notification, press 5.\nAI: Goodbye.\nUser: Thank you for call\n",
+  "audio": "recordings/2026/12/01a24cad-4fcc-7001-8590-8b3536558929.wav"
+}
