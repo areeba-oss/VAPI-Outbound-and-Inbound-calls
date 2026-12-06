@@ -1,0 +1,13 @@
+{
+  "callId": "01a24d47-8e3a-7113-aeb0-c262cd3f5efe",
+  "leadName": "Kelly",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-06T21:34:45.405Z",
+  "endedAt": "2026-12-06T21:36:16.649Z",
+  "durationSec": 91,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Kelly regarding Amazon brand growth, following up on Kelly's initial outreach. Despite Kelly stating she had no current challenges, Bella scheduled a call for her with a business consultant in one hour, confirming Kelly's email address for the booking.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Kelly?\nUser: Yes.\nAI: Am I speaking with Kelly?\nUser: Yes.\nAI: Hi, Kelly. You reached out about Amazon brand growth. What's the main challenge you're dealing with right now?\nUser: Nothing.\nAI: Got it. I'd still love to get you on a quick call with 1 of our business consultants. When works best for you?\nUser: 1 hour.\nAI: And what time zone are you in?\nUser: Eastern.\nAI: So our consultant can connect with you in about an hour. What email should I use?\nUser: Kelly l fowl at g mail dot com.\nAI: Let me go ahead and get that booked for you.\n",
+  "audio": "recordings/2026/12/01a24d47-8e3a-7113-aeb0-c262cd3f5efe.wav"
+}
