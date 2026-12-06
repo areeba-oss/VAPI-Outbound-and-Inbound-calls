@@ -1,0 +1,13 @@
+{
+  "callId": "01a24ce9-be5a-7001-8bba-bb394f642256",
+  "leadName": "Satya",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-06T19:51:59.227Z",
+  "endedAt": "2026-12-06T19:52:46.651Z",
+  "durationSec": 47,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Satya to follow up on their inquiry regarding TikTok shop support and schedule a consultation. After confirming Satya's identity and the reason for their outreach, the call ended abruptly.",
+  "transcript": "User: Hi. If you record your name and reason for calling, I'll see if this person is available.\nAI: Hi. This is Bella from SPC Tech calling for Satya. They recently reached out to us, and I'm just following up to get them scheduled with 1 of our consultants.\nUser: Thanks. Please stay on the line.\nAI: Of course.\nUser: Hello?\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Satya?\nUser: Yes.\nAI: Hi, Satya. You reached out about TikTok shop support.\n",
+  "audio": "recordings/2026/12/01a24ce9-be5a-7001-8bba-bb394f642256.wav"
+}
