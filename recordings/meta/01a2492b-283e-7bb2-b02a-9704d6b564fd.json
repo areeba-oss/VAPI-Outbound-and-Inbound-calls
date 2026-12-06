@@ -1,0 +1,13 @@
+{
+  "callId": "01a2492b-283e-7bb2-b02a-9704d6b564fd",
+  "leadName": "John",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-06T02:25:28.833Z",
+  "endedAt": "2026-12-06T02:26:44.369Z",
+  "durationSec": 76,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech left a voicemail for John, following up on his outreach to their company. She called to schedule him with a business consultant and asked him to call back at his convenience to set up a time.",
+  "transcript": "User: Your call has been forwarded to an automated voice messaging system. 9 1 9 9 4 9 6 5 2 2 is not available. At the tone, please record your message. When you've finished recording, you may hang up, or press 1 for more options. To leave a callback number, press 5.\nAI: Hi, John. This is Bella from SPC Tech calling because you reached out to us. Just giving you a quick follow-up call to get you scheduled with 1 of our business consultants. You can call us back when it's convenient, or if we reconnect later, I'll help get a time set up. Thanks.\n",
+  "audio": "recordings/2026/12/01a2492b-283e-7bb2-b02a-9704d6b564fd.wav"
+}
