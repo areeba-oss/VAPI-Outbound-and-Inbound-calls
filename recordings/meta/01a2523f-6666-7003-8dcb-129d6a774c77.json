@@ -1,0 +1,13 @@
+{
+  "callId": "01a2523f-6666-7003-8dcb-129d6a774c77",
+  "leadName": "Rawl",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-07T20:43:38.419Z",
+  "endedAt": "2026-12-07T20:45:22.077Z",
+  "durationSec": 104,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech called to schedule Raul with one of their business consultants, following up on his recent outreach. Raul was unavailable, so Bella left a message asking him to call back at his convenience.",
+  "transcript": "User: Hi. If you record your name and reason for calling, I'll see if this person is available.\nAI: Hi. This is Bella from SPC Tech calling for Raul. He recently reached out to us, and I'm just following up to get him scheduled with 1 of our business consultants.\nUser: Thanks, Bella. Please stay on the line.\nAI: Of course.\nUser: I'm sorry. This person is not available. If you would like to leave an additional message, please reply after the tone.\nAI: Hi. This is Bella from SPC Tech calling for Raul. Recently reached out to us, and I'm following up to get him scheduled with 1 of our business consultants. You can give us a callback when it's convenient. Thanks.\n",
+  "audio": "recordings/2026/12/01a2523f-6666-7003-8dcb-129d6a774c77.wav"
+}
