@@ -1,0 +1,13 @@
+{
+  "callId": "01a241e9-7494-7000-a3da-99d4064823ff",
+  "leadName": "TEST4HUBSPOT",
+  "company": "test",
+  "request": "#contact_page_form .elementor-form, .elementor-form-waiting",
+  "startedAt": "2026-12-04T16:35:49.185Z",
+  "endedAt": "2026-12-04T16:36:19.760Z",
+  "durationSec": 31,
+  "endedReason": "customer-ended-call",
+  "summary": "The user initiated the call requesting an order edit. The AI agent introduced themselves and attempted to confirm the user's identity, but the call ended abruptly before any further interaction.",
+  "transcript": "User: Order edit.\nAI: Hi. This is Bella from SPC Tech. Am I speaking with test for HubSpot?\n",
+  "audio": "recordings/2026/12/01a241e9-7494-7000-a3da-99d4064823ff.wav"
+}

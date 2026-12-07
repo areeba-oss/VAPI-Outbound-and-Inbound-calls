@@ -1,0 +1,13 @@
+{
+  "callId": "01a2440b-95c1-711c-96f9-877bfc6ad4f9",
+  "leadName": "Abbie",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-05T02:32:28.723Z",
+  "endedAt": "2026-12-05T02:33:57.953Z",
+  "durationSec": 89,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Abby regarding her inquiry about TikTok shop support, as Abby is having trouble setting it up. They scheduled a follow-up call with a business consultant for Monday at 11 AM Eastern Time to assist with the setup process. Bella confirmed Abby's email address and sent the meeting details.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from s\nUser: Hi.\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Abby?\nUser: This is she.\nAI: You reached out about TikTok shop support. What's the main challenge you're dealing with right now?\nUser: Trying to get it set up.\nAI: Got it. I'd love to get you on a quick call with 1 of our business consultants. When works best for you?\nUser: Monday.\nAI: What time works for you, and what time zone are you in?\nUser: 11 o'clock.\nAI: And what time zone are you in?\nUser: Eastern Time.\nAI: Monday at 11 eastern works. I have your email as Akamara 0 7 at hot mail dot com. Is that correct?\nUser: Yes.\nAI: Let me go ahead and get that booked for you. Have sent your meeting details to our consultant. Please do expect a call from us.\nUser: Okay.\nAI: You're all set. Talk soon.\nUser: Thank you.\nAI: You're welcome. Bye.\nUser: Bye.\n",
+  "audio": "recordings/2026/12/01a2440b-95c1-711c-96f9-877bfc6ad4f9.wav"
+}

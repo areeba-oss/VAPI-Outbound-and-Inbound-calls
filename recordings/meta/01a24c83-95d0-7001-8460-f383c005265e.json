@@ -1,0 +1,13 @@
+{
+  "callId": "01a24c83-95d0-7001-8460-f383c005265e",
+  "leadName": "Willie",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-06T18:00:28.127Z",
+  "endedAt": "2026-12-06T18:01:42.261Z",
+  "durationSec": 74,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Willie regarding his Amazon brand growth inquiry, where Willie identified his main challenges as sales, traffic, and converting traffic. Bella scheduled a follow-up call with a business consultant for Willie at 1 PM Eastern time and confirmed his email address.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Willie?\nUser: Yeah.\nAI: Am I speaking with Willie?\nUser: Yes.\nAI: Hi, Willie. You reached out about Amazon brand growth. What's the main challenge you're facing right now?\nUser: Doing sales.\nUser: Traffic. Converting traffic.\nAI: Got it. I'd love to get you on a quick call with 1 of our business consultants. When works best for you?\nUser: Whenever. Afternoon.\nAI: And what time zone are you in?\nUser: Eastern.\nAI: What time in the afternoon works best for you?\nUser: 1 o'clock.\nAI: 1 PM eastern works. I have your email as w day Capital at Gmail dot com. Is that correct?\nUser: Hello?\nUser: Correct.\nUser: That's correct.\nAI: You're all set. Our consultant will reach out at that time. Talk soon.\n",
+  "audio": "recordings/2026/12/01a24c83-95d0-7001-8460-f383c005265e.wav"
+}
