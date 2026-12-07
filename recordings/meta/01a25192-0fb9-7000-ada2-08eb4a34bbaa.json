@@ -1,0 +1,13 @@
+{
+  "callId": "01a25192-0fb9-7000-ada2-08eb4a34bbaa",
+  "leadName": "Angela",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-07T17:34:20.762Z",
+  "endedAt": "2026-12-07T17:34:54.251Z",
+  "durationSec": 33,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Angela regarding TikTok shop support. Angela requested a callback for a later time, and they agreed that Bella would call back at 1 PM. The call ended with the callback scheduled.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Angela?\nUser: Yes.\nAI: Hi, Angela. You reached out about TikTok shop support. What's the main challenge you're dealing with there right now? Pull records?\nUser: Can I call? Can you call back later?\nAI: Of course. When would be a better time to call back?\nUser: 1 o'clock PM.\nAI: Got it. I'll call you back at 1 PM. Have a great day.\n",
+  "audio": "recordings/2026/12/01a25192-0fb9-7000-ada2-08eb4a34bbaa.wav"
+}
