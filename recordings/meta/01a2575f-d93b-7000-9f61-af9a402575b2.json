@@ -1,0 +1,13 @@
+{
+  "callId": "01a2575f-d93b-7000-9f61-af9a402575b2",
+  "leadName": "Jessica",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-08T20:37:17.269Z",
+  "endedAt": "2026-12-08T20:38:08.048Z",
+  "durationSec": 51,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Jessica to schedule a meeting with a business consultant, following up on Jessica's recent outreach. Bella left a voicemail asking Jessica to call back at her convenience.",
+  "transcript": "User: The YouMail subscriber at 5 1 8 4 6 1 5 9 2 1 is currently unavailable. Please leave a message.\nAI: Hi, Jessica. This is Bella from SPC Tech. You recently reached out to us, and I'm just calling to help get you scheduled with 1 of our business consultants. Please give us a callback when you have a moment. Thank you.\nUser: Rerecord your message, press 1. Discard your message,\nAI: Okay. Thank you. I'll take 2\nUser: press 2. Mark your message urgent, press 3. Replay your recording, press 4. Save this recording, press the pound\nAI: Thank you very much.\nUser: key or hang up. Your message has been sent.\n",
+  "audio": "recordings/2026/12/01a2575f-d93b-7000-9f61-af9a402575b2.wav"
+}
