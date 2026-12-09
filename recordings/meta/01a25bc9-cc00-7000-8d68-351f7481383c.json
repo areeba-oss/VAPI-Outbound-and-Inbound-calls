@@ -1,0 +1,13 @@
+{
+  "callId": "01a25bc9-cc00-7000-8d68-351f7481383c",
+  "leadName": "Stevenson",
+  "company": "",
+  "request": "Amazon Account reinstatement - Meta Form-Sms Verification-New Update Aug'26- Lifetime Budget",
+  "startedAt": "2026-12-09T17:11:52.375Z",
+  "endedAt": "2026-12-09T17:13:30.057Z",
+  "durationSec": 98,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech left a voicemail for Stevenson, following up on their recent outreach. She was calling to schedule Stevenson with one of their consultants. Bella asked Stevenson to call back at their convenience or stated that SPC Tech would try them again.",
+  "transcript": "User: The subscriber you are trying to reach is not available. Please leave your message after the tone.\nAI: Hi, Stevenson. This is Bella from SPC Tech. You recently reached out to us, and I'm calling to get you scheduled with 1 of our consultants. You can call us back at your convenience, or if it's easier, we'll try you again. Have a great day.\nAI: 2 out of Thank you very much.\nAI: Do you wanna pull records? Do\nUser: Thank\n",
+  "audio": "recordings/2026/12/01a25bc9-cc00-7000-8d68-351f7481383c.wav"
+}
