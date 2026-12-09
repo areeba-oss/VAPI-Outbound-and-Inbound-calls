@@ -1,0 +1,13 @@
+{
+  "callId": "01a2592d-5a20-7cce-be13-db4936939187",
+  "leadName": "Josue",
+  "company": "",
+  "request": "Amazon Account reinstatement - Meta Form-Sms Verification-New Update Aug'26- Lifetime Budget",
+  "startedAt": "2026-12-09T05:01:19.001Z",
+  "endedAt": "2026-12-09T05:01:28.841Z",
+  "durationSec": 10,
+  "endedReason": "customer-ended-call",
+  "summary": "The call began with the user saying \"Hello?\", to which Bella from SPC Tech responded by introducing herself. The customer then ended the call immediately after this introduction.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from SPC Tech.\n",
+  "audio": "recordings/2026/12/01a2592d-5a20-7cce-be13-db4936939187.wav"
+}
