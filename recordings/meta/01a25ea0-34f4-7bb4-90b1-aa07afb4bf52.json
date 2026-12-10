@@ -1,0 +1,13 @@
+{
+  "callId": "01a25ea0-34f4-7bb4-90b1-aa07afb4bf52",
+  "leadName": "RASHID",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-10T06:24:52.574Z",
+  "endedAt": "2026-12-10T06:25:40.094Z",
+  "durationSec": 48,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SP Tech called Rashid back regarding his recent inquiry. She left a message asking him to return her call when he gets a chance.",
+  "transcript": "User: Hello, and thank you for calling. We're not able to take your call at this time. But if you leave your name and a detailed message, and your phone number, we will return your call as soon as possible.\nAI: Hi, Rashid. This is Bella from SP Tech calling back regarding your recent inquiry. Please give us a callback when you get a chance. Thank you.\nUser: Rerecord your message, press 1. To your message, press 2. Mark your message urgent, press 3. Replay your recording, press 4. Save this recording, press the pound key or hang up. Your message has been sent. Goodbye.\n",
+  "audio": "recordings/2026/12/01a25ea0-34f4-7bb4-90b1-aa07afb4bf52.wav"
+}
