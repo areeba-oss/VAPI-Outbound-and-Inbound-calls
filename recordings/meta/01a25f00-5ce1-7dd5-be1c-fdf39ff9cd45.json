@@ -1,0 +1,13 @@
+{
+  "callId": "01a25f00-5ce1-7dd5-be1c-fdf39ff9cd45",
+  "leadName": "Lonnie",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-10T08:10:18.376Z",
+  "endedAt": "2026-12-10T08:11:23.563Z",
+  "durationSec": 65,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech left a voicemail for Lonnie, following up on their inquiry about Amazon brand growth. She called to help book Lonnie with a consultant and asked them to call back or reply to their email to schedule a convenient time.",
+  "transcript": "User: Your call has been forwarded to voicemail. The person you're trying to reach is not available. At the tone, please record your message. You have finished recording, you may hang up.\nAI: Hi, Lonnie. This is Bella from SPC Tech. You recently reached out to us about Amazon brand growth and I'm calling to help get you booked with 1 of our consultants. You can call us back or reply to our email with a good time, and we'll get that set up. Talk soon.\n",
+  "audio": "recordings/2026/12/01a25f00-5ce1-7dd5-be1c-fdf39ff9cd45.wav"
+}
