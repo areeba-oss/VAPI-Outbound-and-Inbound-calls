@@ -1,0 +1,13 @@
+{
+  "callId": "01a25d6a-a68c-7bb4-89f2-914753b2563d",
+  "leadName": "Lindsey",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-10T00:47:13.001Z",
+  "endedAt": "2026-12-10T00:47:51.002Z",
+  "durationSec": 38,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Lindsey Debo, but Lindsey's voicemail was full. Bella initially attempted to leave a message but then stated no message was needed, instead opting to send an SMS notification. The call concluded after Bella pressed 5 to send the notification.",
+  "transcript": "User: Please leave your message for Lindsey Debo. Sorry. Mailbox is full. To send an SMS notification, press 5.\nAI: Hi, Lindsay. This is Bella from SPC Tech\nUser: To send an SMS notification, press 5.\nAI: calling\nAI: No message needed. Thank you.\nUser: To send an SMS notification, press 5.\nAI: 5.\nUser: Thank you for calling.\n",
+  "audio": "recordings/2026/12/01a25d6a-a68c-7bb4-89f2-914753b2563d.wav"
+}
