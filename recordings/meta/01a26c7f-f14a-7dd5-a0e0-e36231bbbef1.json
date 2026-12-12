@@ -1,0 +1,13 @@
+{
+  "callId": "01a26c7f-f14a-7dd5-a0e0-e36231bbbef1",
+  "leadName": "Lizamara",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-12T23:04:19.117Z",
+  "endedAt": "2026-12-12T23:05:13.457Z",
+  "durationSec": 54,
+  "endedReason": "silence-timed-out",
+  "summary": "The AI, Bella from SPC Tech, introduced herself and asked to speak with Liza Mara. The call ended almost immediately due to silence, indicating no further conversation took place.",
+  "transcript": "User: To your\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Liza Mara?\n",
+  "audio": "recordings/2026/12/01a26c7f-f14a-7dd5-a0e0-e36231bbbef1.wav"
+}
