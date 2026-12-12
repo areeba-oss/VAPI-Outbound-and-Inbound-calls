@@ -1,0 +1,13 @@
+{
+  "callId": "01a26970-c59f-7228-b804-55290b881194",
+  "leadName": "Isis",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-12T08:48:56.692Z",
+  "endedAt": "2026-12-12T08:49:05.585Z",
+  "durationSec": 9,
+  "endedReason": "customer-ended-call",
+  "summary": "The call was brief and ended with an automated message stating that the recipient's voicemail box had not been set up. The customer subsequently ended the call.",
+  "transcript": "User: I'm sorry. You can't leave a message because the person you called has a voice mailbox that hasn't been set up yet. Goodbye.\n",
+  "audio": "recordings/2026/12/01a26970-c59f-7228-b804-55290b881194.wav"
+}
