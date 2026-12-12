@@ -1,0 +1,13 @@
+{
+  "callId": "01a26b8d-6068-7000-aac8-614fca88a518",
+  "leadName": "Hector",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-12T18:39:24.608Z",
+  "endedAt": "2026-12-12T18:40:25.836Z",
+  "durationSec": 61,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech left a voicemail for Hector, following up on his request for assistance with Amazon brand growth. She asked him to return her call when he had a moment, or stated they would try to reach him again later.",
+  "transcript": "User: Please leave your message for 9 1 7 8 1 8 6 1 8 9.\nAI: Hi, Hector. This is Bella from SPC Tech. Calling to follow-up on your request for help with Amazon brand growth. Please give us a callback when you have a moment, or we'll try you again later. Thanks.\n",
+  "audio": "recordings/2026/12/01a26b8d-6068-7000-aac8-614fca88a518.wav"
+}
