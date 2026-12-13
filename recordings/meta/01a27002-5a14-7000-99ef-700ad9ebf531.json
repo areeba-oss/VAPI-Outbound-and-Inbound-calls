@@ -1,0 +1,13 @@
+{
+  "callId": "01a27002-5a14-7000-99ef-700ad9ebf531",
+  "leadName": "John",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-13T15:25:34.343Z",
+  "endedAt": "2026-12-13T15:27:42.885Z",
+  "durationSec": 129,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called John regarding his TikTok shop support request. John explained his main challenge was getting more views, and Bella offered to schedule a call with a business consultant. They successfully scheduled a follow-up call for 11 AM Eastern time, and Bella confirmed John's email for the meeting details.",
+  "transcript": "User: Hi. If you record your name and reason for calling, I'll see if this person is available.\nAI: Hi. This is Bella from SPC Tech. I'm calling for John because he recently reached out to us about help with his TikTok shop. And I just need a quick minute to get him scheduled with 1 of our consultants. He's available, that'd be great.\nUser: Man, that's pretty. Look at that dress. Uh-huh. Exactly. Hello?\nAI: Hi. This is Bella from SPC Tech. I speaking with John?\nUser: Yes. Yes. 1 9 1 7.\nAI: Hi, John. You reached out about\nUser: 0.\nAI: Hi, John. You reached out about TikTok shop support. What's the main challenge you're dealing with right now?\nUser: Just swapping over my Just trying to get more people to look at my views.\nAI: Got it. I'd love to get you on a quick call with 1 of our business consultants. When works best for you?\nUser: Anytime.\nAI: What time works best for you, and what time zone are you in?\nUser: Eastern time zone. 11 o'clock would be good.\nUser: 11 AM.\nAI: And is that 11 AM? I have your email as j h\nUser: Yes.\nAI: 3 2 5 1 1 3 0 at Gmail dot com. Is that correct?\nUser: Yes.\nAI: I have sent your meeting details to our consultant. Please do expect a call from us.\nUser: Thank you.\nAI: You're welcome. Have a good 1.\n",
+  "audio": "recordings/2026/12/01a27002-5a14-7000-99ef-700ad9ebf531.wav"
+}
