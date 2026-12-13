@@ -1,0 +1,13 @@
+{
+  "callId": "01a27188-6547-7000-9d77-e7608973575f",
+  "leadName": "Nikita",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-13T22:31:37.254Z",
+  "endedAt": "2026-12-13T22:31:45.997Z",
+  "durationSec": 9,
+  "endedReason": "customer-ended-call",
+  "summary": "The call reached a voicemail that had not been set up, indicating the recipient was unavailable. The call subsequently ended because the customer disconnected.",
+  "transcript": "User: I'm sorry. The person you are trying to reach has a voice mail by that has not been set up yet. Please try your call again later. Goodbye.\n",
+  "audio": "recordings/2026/12/01a27188-6547-7000-9d77-e7608973575f.wav"
+}
