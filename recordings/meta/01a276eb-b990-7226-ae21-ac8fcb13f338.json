@@ -1,0 +1,13 @@
+{
+  "callId": "01a276eb-b990-7226-ae21-ac8fcb13f338",
+  "leadName": "Victoria",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-14T23:38:19.040Z",
+  "endedAt": "2026-12-14T23:38:27.731Z",
+  "durationSec": 9,
+  "endedReason": "customer-ended-call",
+  "summary": "The call was brief and ended with an automated message stating that the recipient's voicemail box had not been set up. The customer subsequently ended the call.",
+  "transcript": "User: I'm sorry. You can't leave a message because the person you called has a voice mailbox that hasn't been set up yet. Goodbye.\n",
+  "audio": "recordings/2026/12/01a276eb-b990-7226-ae21-ac8fcb13f338.wav"
+}
