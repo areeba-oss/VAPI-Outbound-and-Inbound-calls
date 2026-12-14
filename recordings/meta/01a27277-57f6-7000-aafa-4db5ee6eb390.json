@@ -1,0 +1,13 @@
+{
+  "callId": "01a27277-57f6-7000-aafa-4db5ee6eb390",
+  "leadName": "Polo",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-14T02:52:51.415Z",
+  "endedAt": "2026-12-14T02:53:36.181Z",
+  "durationSec": 45,
+  "endedReason": "silence-timed-out",
+  "summary": "The call was extremely brief, with the user only stating their name. The AI apologized for a mistake, and the call subsequently ended due to silence.",
+  "transcript": "User: Lisa Wilson.\nAI: Sorry about that. My mistake. Have a great day.\n",
+  "audio": "recordings/2026/12/01a27277-57f6-7000-aafa-4db5ee6eb390.wav"
+}
