@@ -1,0 +1,13 @@
+{
+  "callId": "01a275d4-08b0-7001-8128-0958c897e8f6",
+  "leadName": "Whitaker",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-14T18:33:19.405Z",
+  "endedAt": "2026-12-14T18:34:31.986Z",
+  "durationSec": 73,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Whitaker regarding his inquiry about TikTok shop support, specifically how to build a shop. Bella arranged for a business consultant to call Whitaker immediately, confirming his email and time zone (CST) for the upcoming meeting. Whitaker was advised to expect a call from the consultant shortly.",
+  "transcript": "User: Hello?\nAI: Hi. This is Bella from SPC Tech. Am I speaking with Whitaker?\nUser: Yes.\nAI: Hi, Whitaker. You reached out about TikTok shop support. What challenge are you dealing with there right now?\nUser: How to build a TikTok shop.\nAI: Got it. I'd love to get you on a quick call with 1 of our business consultants. When works best for you?\nUser: Right now.\nAI: What time zone are you in?\nUser: C s t.\nAI: So our consultant can connect with you in the next few minutes. Does that work for you? I have your email as whittaker dot senior dot christopher at gmail dot com.\nUser: Yes.\nAI: Is that correct?\nUser: Yes.\nAI: I have sent your meeting details to our consultant. Please do expect a call from us.\n",
+  "audio": "recordings/2026/12/01a275d4-08b0-7001-8128-0958c897e8f6.wav"
+}
