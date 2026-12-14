@@ -1,0 +1,13 @@
+{
+  "callId": "01a275e8-8b0e-7000-9a6b-15ac78840302",
+  "leadName": "Mirlene",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-14T18:55:05.524Z",
+  "endedAt": "2026-12-14T18:55:14.038Z",
+  "durationSec": 9,
+  "endedReason": "customer-ended-call",
+  "summary": "The caller attempted to leave a message but was unable to do so because the recipient's mailbox was full. The call ended shortly after this notification.",
+  "transcript": "User: Sorry. The mailbox is full, and there is not enough space to leave a message. Goodbye.\n",
+  "audio": "recordings/2026/12/01a275e8-8b0e-7000-9a6b-15ac78840302.wav"
+}
