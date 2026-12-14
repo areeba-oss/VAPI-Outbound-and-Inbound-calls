@@ -1,0 +1,13 @@
+{
+  "callId": "01a273d0-99a1-7000-b29a-78fc1cfe5cde",
+  "leadName": "Miki",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-14T09:09:48.251Z",
+  "endedAt": "2026-12-14T09:11:21.001Z",
+  "durationSec": 93,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called Mickey to schedule an appointment with one of their consultants, as Mickey had previously reached out to them. Mickey was unavailable, so Bella left a voicemail asking them to call back at their convenience.",
+  "transcript": "User: Hey, Vicky.\nUser: Still can I get back to you, and I'll call back later? Thanks. Bye. Can't take your call now.\nUser: At the tone, please record your message. When you've finished recording, simply hang up, or press pound for further options.\nAI: Hi, Mickey. This is Bella from SPC Tech. You recently reached out to us, so I was calling to get you booked with 1 of our consultants. Feel free to call us back when it's convenient. Talk soon.\nUser: To review, rerecord, or add to your message, press 1. To mark your message urgent, press 2. To mark your message private, press 3. To send your message as is, press pound. Are you still there? To review, rerecord, or add to your message, press 1. To mark your message urgent, press 2. To mark your message private, press 3. To send your message as is, press pound. Are you still there? To review, rerecord, or add to your message, press 1. To mark your message urgent, press 2. To mark your message private, press 3. To send your message as is, press pound. Are you still there? Your message has been sent. Goodbye.\n",
+  "audio": "recordings/2026/12/01a273d0-99a1-7000-b29a-78fc1cfe5cde.wav"
+}
