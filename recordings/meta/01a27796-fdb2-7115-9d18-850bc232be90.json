@@ -1,0 +1,13 @@
+{
+  "callId": "01a27796-fdb2-7115-9d18-850bc232be90",
+  "leadName": "Hannah",
+  "company": "",
+  "request": "Tiktok Shop Lead - New",
+  "startedAt": "2026-12-15T02:45:28.723Z",
+  "endedAt": "2026-12-15T02:46:27.953Z",
+  "durationSec": 59,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech called Hannah regarding her TikTok shop support inquiry. Bella's purpose was to book Hannah with a consultant and left a message for Hannah to call back or expect another attempt. The call ended as a voicemail due to silence.",
+  "transcript": "User: Please leave your message for 4 1 7 6 9 3 4 1 2 2.\nAI: Hi, Hannah. This is Bella from SPC Tech. You recently reached out about TikTok shop support, and I was calling to get you booked with 1 of our consultants. You can call us back, or we'll try you again soon. Talk soon.\n",
+  "audio": "recordings/2026/12/01a27796-fdb2-7115-9d18-850bc232be90.wav"
+}
