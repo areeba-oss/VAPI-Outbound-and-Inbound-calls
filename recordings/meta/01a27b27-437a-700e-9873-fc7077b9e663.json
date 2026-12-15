@@ -1,0 +1,13 @@
+{
+  "callId": "01a27b27-437a-700e-9873-fc7077b9e663",
+  "leadName": "Morgan",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-15T19:21:44.132Z",
+  "endedAt": "2026-12-15T19:21:52.783Z",
+  "durationSec": 9,
+  "endedReason": "customer-ended-call",
+  "summary": "The call reached a voicemail that had not been set up, preventing the caller from leaving a message. The call subsequently ended because the customer hung up.",
+  "transcript": "User: I'm sorry. The person you are trying to reach has a voice mailbox that has not been set up yet. Please try your call again later. Goodbye.\n",
+  "audio": "recordings/2026/12/01a27b27-437a-700e-9873-fc7077b9e663.wav"
+}
