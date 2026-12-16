@@ -1,0 +1,13 @@
+{
+  "callId": "01a27e1e-fa1c-755b-b0b1-778ec6045408",
+  "leadName": "Omar",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-16T09:11:58.339Z",
+  "endedAt": "2026-12-16T09:12:57.769Z",
+  "durationSec": 59,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech left a voicemail for Omar, returning his call to help him set up one of their business services. She invited him to call back at his convenience or stated they would try him again soon.",
+  "transcript": "User: Your call has been forwarded to voicemail. The person you're trying to reach is not available. At the tone, please record your message. You have finished recording, you may hang up.\nAI: Hi, Omar. This is Bella from SPC Tech. You recently reached out to us, and I'm calling to help get you set up with 1 of our business You can call us back when it's convenient, or we'll try you again soon. Thanks.\n",
+  "audio": "recordings/2026/12/01a27e1e-fa1c-755b-b0b1-778ec6045408.wav"
+}
