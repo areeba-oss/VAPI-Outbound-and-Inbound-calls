@@ -1,0 +1,13 @@
+{
+  "callId": "01a27d31-a7a4-7000-8679-a29b5f42af10",
+  "leadName": "Justin",
+  "company": "",
+  "request": "Amazon Brand Growth | Q4-Updated 3 Sept'26",
+  "startedAt": "2026-12-16T04:52:21.673Z",
+  "endedAt": "2026-12-16T04:53:24.236Z",
+  "durationSec": 63,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech attempted to connect with Justin regarding an information request he submitted. The call was screened by Nomo Robo and ultimately timed out due to silence before a connection could be made.",
+  "transcript": "User: Hi. Your call is being screened by Nomo Robo. To connect and talk, say your name and why you're calling, then press 1.\nAI: Hi. This is Bella from SPC Tech calling for Justin about the information request he submitted. Saw 1.\n",
+  "audio": "recordings/2026/12/01a27d31-a7a4-7000-8679-a29b5f42af10.wav"
+}
