@@ -1,0 +1,13 @@
+{
+  "callId": "01a2c2c5-52e2-7000-b5c4-b0572f8523fe",
+  "leadName": "Buz",
+  "company": "",
+  "request": "Amazon Account reinstatement - Meta Form-Sms Verification-New Update Aug'26- Lifetime Budget",
+  "startedAt": "2026-12-29T17:07:52.810Z",
+  "endedAt": "2026-12-29T17:09:36.416Z",
+  "durationSec": 104,
+  "endedReason": "silence-timed-out",
+  "summary": "Bella from SPC Tech called Buzz regarding his Amazon account reinstatement inquiry to schedule a consultation. Buzz was unavailable, so Bella left a voicemail asking him to call back or to expect a follow-up. The call ended due to silence.",
+  "transcript": "User: The Google subscriber you have called is not available. Please leave a message after the tone.\nAI: Hi, Buzz. This is Bella from SPC Tech. You recently reached out to us about Amazon account reinstate and I'm calling to get you scheduled with 1 of our consultants. Give us a callback when you have a moment, or keep an eye out for our follow-up. Talk soon.\nAI: Okay. Thank you. Thank you. I'll take 2 out of Thank you very much.\nAI: Do you wanna pull records?\n",
+  "audio": "recordings/2026/12/01a2c2c5-52e2-7000-b5c4-b0572f8523fe.wav"
+}
