@@ -1,0 +1,13 @@
+{
+  "callId": "01a2c4d7-dead-7dd4-b1cc-a88f9ebf97bd",
+  "leadName": "Idrees",
+  "company": "",
+  "request": "Amazon Account reinstatement - Meta Form-Sms Verification-New Update Aug'26- Lifetime Budget",
+  "startedAt": "2026-12-30T02:47:02.912Z",
+  "endedAt": "2026-12-30T02:47:40.028Z",
+  "durationSec": 37,
+  "endedReason": "customer-ended-call",
+  "summary": "Bella from SPC Tech called, initially mistaking the recipient, Bruce, for Idris. Upon realizing her error, Bella apologized and ended the call. The call concluded with the customer hanging up.",
+  "transcript": "User: No.\nAI: Sorry about that. My\nUser: Hello?\nAI: Hi. This is Bella.\nUser: Hello? Hi. Can you hear me?\nAI: Yes. Hi. This is Bella from SPC Tech. Am I speaking with Idris?\nUser: Yeah. Bruce speaking.\nAI: Sorry about that. My mistake. Have a great day.\nUser: May I\n",
+  "audio": "recordings/2026/12/01a2c4d7-dead-7dd4-b1cc-a88f9ebf97bd.wav"
+}
